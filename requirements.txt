@@ -1,0 +1,5 @@
+flask
+numpy
+google-generativeai
+python-dotenv
+faiss-cpu
