@@ -14,8 +14,7 @@ logging.basicConfig(level=logging.INFO, format='%(asctime)s - %(levelname)s - %(
 
 # --- AI & Model Configuration ---
 TEXT_EMBEDDING_MODEL = "gemini-embedding-2"
-GENERATIVE_MODEL_NAME = "gemini-2.5-pro"
-
+GENERATIVE_MODEL_NAME = "gemini-3.8-flash"
 # --- AI Prompts ---
 CV_ANALYSIS_PROMPT = """
 You are an expert HR recruitment assistant. Analyze the following CV text and extract the information into a valid JSON object.
